@@ -1,6 +1,7 @@
 # ClickPath: product analytics, A/B testing and propensity modelling
 
-**Live dashboard:** https://clickpath-ab.streamlit.app
+**Live dashboard:** https://clickpath-ab.streamlit.app  
+**Case study page:** https://minall03.github.io/clickpath/
 
 **Question:** where do shoppers drop out, did a checkout redesign actually help, and who is likely to buy?
 
