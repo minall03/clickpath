@@ -1,5 +1,7 @@
 # ClickPath: product analytics, A/B testing and propensity modelling
 
+**Live dashboard:** https://clickpath-ab.streamlit.app
+
 **Question:** where do shoppers drop out, did a checkout redesign actually help, and who is likely to buy?
 
 > Data is **simulated** (40,000 signups; seeded generator in `analysis/generate_data.py`) with a known planted effect, so every method can be checked against ground truth. These are not real company results.
