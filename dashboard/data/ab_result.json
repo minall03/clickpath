@@ -1,0 +1,17 @@
+{
+  "control_users": 19952,
+  "treatment_users": 20048,
+  "control_conv": 0.0691,
+  "treatment_conv": 0.0733,
+  "abs_lift_pp": 0.42,
+  "rel_lift_pct": 6.0,
+  "z": 1.62,
+  "p_value": 0.1059,
+  "ci95_low_pp": -0.09,
+  "ci95_high_pp": 0.92,
+  "srm_p_value": 0.631,
+  "n_needed_per_arm_for_observed_lift": 60032,
+  "rpu_control": 6.04,
+  "rpu_treatment": 6.53,
+  "rpu_p_value": 0.0542
+}

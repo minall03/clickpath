@@ -1,0 +1,6 @@
+step,users,pct_of_signups,step_conversion_pct
+Signed up,40000,100.0,
+viewed_product,23747,59.4,59.4
+added_to_cart,8171,20.4,34.4
+started_checkout,4488,11.2,54.9
+purchased,2848,7.1,63.5
